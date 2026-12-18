@@ -1,0 +1,18 @@
+{
+  "name": "myai-assistant",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A simple, self-hosted AI chat assistant with a server-side OpenAI API integration.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^4.80.1"
+  }
+}

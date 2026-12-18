@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple personal AI chat assistant.">
+  <title>MyAI Assistant</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">✦</span><span>MyAI</span></div>
+      <button class="new-chat" id="new-chat">＋ New chat</button>
+      <div class="sidebar-note">
+        <p class="eyebrow">YOUR ASSISTANT</p>
+        <p>Ask questions, explore ideas, or get help with writing and coding.</p>
+      </div>
+      <div class="sidebar-footer">An open-source starter project</div>
+    </aside>
+
+    <section class="chat-panel" aria-label="Chat">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">PERSONAL AI</p>
+          <h1>Assistant <span class="status-dot" aria-label="Ready"></span></h1>
+        </div>
+        <a class="github-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </header>
+
+      <div class="messages" id="messages" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">✦</div>
+          <h2>What can I help you with?</h2>
+          <p>Start with a question or choose an idea below.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explain a difficult topic in simple terms.">Explain something</button>
+            <button class="suggestion" data-prompt="Help me brainstorm ideas for a small project.">Brainstorm ideas</button>
+            <button class="suggestion" data-prompt="Help me write a clear and friendly email.">Write something</button>
+          </div>
+        </div>
+      </div>
+
+      <form class="composer" id="chat-form">
+        <label class="sr-only" for="message-input">Your message</label>
+        <textarea id="message-input" rows="1" maxlength="4000" placeholder="Message MyAI..." required></textarea>
+        <div class="composer-bottom">
+          <span>MyAI can make mistakes. Check important information.</span>
+          <button class="send-button" id="send-button" type="submit" aria-label="Send message">↑</button>
+        </div>
+      </form>
+      <p class="config-hint" id="config-hint">Connect your API key on the server to enable AI replies.</p>
+    </section>
+  </main>
+</body>
+</html>
